@@ -13,4 +13,4 @@ https://gofund.me/f97af895e
 
 Have a great day!
 
-sites.google.com/view/kelphal
+https://sites.google.com/view/kelphal
