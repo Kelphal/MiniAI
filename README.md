@@ -7,10 +7,7 @@ Just run as administrator and let it work.
 That's it! If you wanna upgrade to 8 Billion Parameters (Packaged At 4B), go to Models & AI In Settings And Upgrade.
 
 
-I am planning in the future to make a online AI, sadly servers are expensive now. You can help by donating even a dollar to me - it means a lot.
-I will feature you in the credits of every video I make about MiniAI, every release of MiniAI, every site of MiniAI. You will help grow the future. TY
-https://gofund.me/f97af895e
+My Pitch, I could not afford a server. Cloud AI is spending millions on GPU clusters while our infrastructure is your device. That's not a limitation, that's the entire value proposition. We will stay free fully and this project is all about the community and you, so even if you don't donate to the GoFundMe - I will still be okay.
 
-Have a great day!
-
+https://www.gofundme.com/f/grow-miniais-future-with-every-dollar
 https://sites.google.com/view/kelphal
