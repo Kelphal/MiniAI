@@ -11,3 +11,7 @@ My Pitch, I could not afford a server. Cloud AI is spending millions on GPU clus
 
 https://www.gofundme.com/f/grow-miniais-future-with-every-dollar
 https://sites.google.com/view/kelphal
+
+
+https://github.com/user-attachments/assets/bfa259e5-94fa-49e2-8833-b7eb4cf408e9
+
